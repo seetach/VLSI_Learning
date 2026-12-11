@@ -1,4 +1,4 @@
-# VLSI Learning and Design Verification
+# VLSI Learning and Design  Verification
 
 ## About Me
 I am an ECE graduate and VLSI Trainer at Technical Hub,
